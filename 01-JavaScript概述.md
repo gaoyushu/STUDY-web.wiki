@@ -1,12 +1,12 @@
 ---
 ## Contents
-* [1 JavaScript简介](#1-javascript简介)
-* [2 JavaScript优缺点](#2-javascript优缺点)
-* [3 JavaScript基本用法](#3-javascript基本用法)
+* [1-1 JavaScript简介](#1-javascript简介)
+* [1-2 JavaScript优缺点](#2-javascript优缺点)
+* [1-3 JavaScript基本用法](#3-javascript基本用法)
 ---
 
-## 1 JavaScript简介
-### 1.1 JavaScript  
+## 1-1 JavaScript简介
+### 1-1.1 JavaScript  
 > 一种基于对象和事件驱动并具有安全性能的计算机客户端脚本语言，主要在web浏览器解释执行。   
 
 * **关于四个基本点**  
@@ -37,7 +37,7 @@
     > JavaScript是弱类型的，Java属于强类型  
     > JavaScript的面向对象是基于原型的（prototype-based）实现的，Java是基于类（class-based）的  
     > **JavaScript只需要“编写-运行”，而Java需要 “编写-编译-链接-运行”**  
-### 1.2 JavaScript优缺点  
+## 1-2 JavaScript优缺点  
   * 五大优点
     > 1.动态类型：不用给变量指定数据类型  
     > 2.弱类型：一个变量可以赋不同类型的值  
@@ -47,7 +47,7 @@
   * 一个缺点：
     > 兼容性差：因为依赖于浏览器执行，所以受各浏览器影响，兼容性较差
 
-## JavaScript基本用法
+## 1-3 JavaScript基本用法
   * 内部JS
     *     <script type="text/javascript">（内部JS内容）</script>  
     * 位置
