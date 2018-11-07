@@ -1,8 +1,8 @@
 ---
 ## Contents
 * [1-1 JavaScript简介](#1-1-javascript简介)
-* [1-2 JavaScript优缺点](#2-1-javascript优缺点)
-* [1-3 JavaScript基本用法](#3-1-javascript基本用法)
+* [1-2 JavaScript优缺点](#1-2-javascript优缺点)
+* [1-3 JavaScript基本用法](#1-3-javascript基本用法)
 ---
 
 ## 1-1 JavaScript简介
