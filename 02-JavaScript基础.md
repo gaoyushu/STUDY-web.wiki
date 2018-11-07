@@ -76,5 +76,5 @@ Contents
   * 程序 = 数据 + 算法  
   * 顺序 / 分支 / 循环
   * 注意点
-    > 1.`switch(a){case "A": (..); break; default:(..);}`
+    > 1.`switch(a){case "A": (..); break; default:(..);}`  
     > 2.`for(var i = 0; i < n; i++)`是被允许的
