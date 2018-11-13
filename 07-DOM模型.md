@@ -41,9 +41,28 @@
       > 通过**类名**获得所有类名相同的标签    `document.getElementsByClassName()`
       * 具体访问某一个值 -> 用for循环（类似数组 但不是数组） `document.write(p[i].innerHTML)//eg`
     * 节点关系获取
-      > 父节点 -> 子节点  
-      > 子节点 -> 父节点  
-      > 前后兄弟节点
+      * 父节点 -> 子节点  
+        * childNodes
+          > 返回节点的子节点集合 之后可以通过循环或索引找到需要的元素节点  
+          > `document.getElementByld("myList").childNodes`   
+          > `document.getElementByld("myList").childNodes[0]`    
+        * children
+          > 返回节点所有元素子节点集合  
+          > `document.getElementByld("myList").children`  
+          > `document.getElementByld("myList").children[0]`    
+        * firstChild / lastChild
+          > 返回指定节点的**首个（最后一个）子节点** 可递归使用获得更深层次节点  
+          > `document.getElementByld("myList").firstChild`  
+        * firstElementChild / lastElementChild
+          > 返回指定节点的**首个（最后一个）元素子节点**
+          > `document.getElementByld("myList").firstElementChild`  
+      * 子节点 -> 父节点  
+        * parentNode / parentElement（加上Element可以找到节点的数值）
+      * 前后兄弟节点
+        * perviousSibling / perviousElementSibling
+          > 返回指定节点紧跟的前一个（元素）兄弟节点  
+          > `document.getElementByld("item").previousSibling`  
+        * nextSibling / nextElementSibling
     * 特殊元素节点
       * HTML元素
         > `document.documentElement`  
