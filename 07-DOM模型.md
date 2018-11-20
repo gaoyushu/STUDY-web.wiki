@@ -53,8 +53,6 @@
         * firstChild / lastChild
           > 返回指定节点的**首个（最后一个）子节点** 可递归使用获得更深层次节点  
           > `document.getElementByld("myList").firstChild`  
-        * firstElementChild / lastElementChild
-          > 返回指定节点的**首个（最后一个）元素子节点**
           > `document.getElementByld("myList").firstElementChild`  
       * 子节点 -> 父节点  
         * parentNode / parentElement（加上Element可以找到节点的数值）
